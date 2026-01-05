@@ -21,5 +21,10 @@ public class Main {
 
         System.out.println("Ingrese la calificacion de la 3tarea");
         Double tarea3 = teclado.nextDouble();
+
+        Double promedio = (tarea+tarea2+tarea3)/3;
+        System.out.println("Su promedio es:"+promedio);
+
+
     }
 }
